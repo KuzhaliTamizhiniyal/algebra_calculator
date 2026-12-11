@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algebra Lab: see how expressions change</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><h1>Algebra Lab</h1><p>Watch how expressions are added, subtracted and multiplied, one step at a time.</p></header>
+<nav id="tabs">
+<button data-m="add">Addition</button><button data-m="sub">Subtraction</button><button data-m="mul">Multiplication</button></nav>
+<div class="legend"><span style="--c:#2563eb" class="t">x terms</span><span style="--c:#7c3aed" class="t">y terms</span><span style="--c:#ea580c" class="t">constants</span><span class="t" style="--c:#16a34a">coefficients are green</span></div>
+<div class="bar"><input id="inp" aria-label="Expression" autocomplete="off" spellcheck="false"><button id="go" class="pri">Start Learning</button></div>
+<div id="chips"></div><div id="err" role="alert"></div>
+<main id="stage" aria-live="polite"></main>
+<div class="ctl">
+<button id="prev">Previous Step</button><button id="next" class="pri">Next Step</button><button id="play">Auto Play</button>
+<button id="rst">Restart</button><button id="all">Show Complete Solution</button><button id="prb">Practice Mode</button></div>
+<div id="prog"></div>
+<section id="prac" hidden><h2>Practice</h2><p>Simplify: <b id="q" class="big"></b></p>
+<div class="bar"><input id="ans" aria-label="Your answer" placeholder="e.g. 5x + 6y + 8" autocomplete="off"><button id="chk" class="pri">Check</button><button id="shw">Show me the steps</button><button id="nq">New question</button></div>
+<p id="fb"></p></section>
+<footer id="test"></footer>
+<script src="script.js"></script></body></html>
